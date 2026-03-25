@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Odoo logs
+*.log
+odoo.log
+
+# Environment variables
+.env
+
+# Virtual environments
+venv/
+.env/
+.envrc
+
+# Odoo config
+odoo.conf
+
+# Filestore (IMPORTANT)
+filestore/
+data_dir/
+
+# PostgreSQL dumps / backups
+*.sql
+*.dump
+*.backup
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (لو بتستخدم assets أو frontend)
+node_modules/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Docker (لو عندك volumes)
+docker-data/
+
+#Project Deocument
+Project Doc.txt

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <record id="view_res_config_settings_inherit_dot_playstation" model="ir.ui.view">
+    <field name="name">res.config.settings.inherit.dot.playstation</field>
+    <field name="model">res.config.settings</field>
+    <field name="inherit_id" ref="base_setup.res_config_settings_view_form" />
+
+    <field name="arch" type="xml">
+      <xpath expr="//form" position="inside">
+        <app string="Dot PlayStation" name="dot_playstation_base"
+          groups="dot_playstation_base.group_dot_playstation_manager">
+
+          <block title="General Settings">
+
+            <setting string="Default Session Rounding">
+              <field name="default_session_rounding" />
+            </setting>
+
+            <setting string="Allow Session Pause">
+              <field name="allow_session_pause" />
+            </setting>
+
+            <setting string="Pricing Note">
+              <field name="default_currency_note" />
+            </setting>
+          </block>
+        </app>
+      </xpath>
+    </field>
+  </record>
+</odoo>

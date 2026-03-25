@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+  <record id="view_partner_form_inherit_dot_playstation" model="ir.ui.view">
+    <field name="name">res.partner.form.inherit.dot.playstation</field>
+    <field name="model">res.partner</field>
+    <field name="inherit_id" ref="contacts.view_partner_form" />
+    <field name="arch" type="xml">
+      <xpath expr="//sheet/notebook" position="inside">
+        <page string="PlayStation">
+          <group>
+            <group>
+              <field name="is_playstation_customer" />
+              <field name="nickname" />
+            </group>
+            <group>
+              <field name="gaming_notes" />
+            </group>
+          </group>
+        </page>
+      </xpath>
+    </field>
+  </record>
+</odoo>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+  <menuitem
+    id="menu_dot_playstation_root"
+    name="Dot PlayStation"
+    sequence="10"
+    groups="dot_playstation_base.group_dot_playstation_user,dot_playstation_base.group_dot_playstation_supervisor,dot_playstation_base.group_dot_playstation_manager"
+  />
+  <!-- menuitem = عنصر قائمة -->
+  <!-- id = XML ID للمينيو -->
+  <!-- sequence = ترتيب الظهور -->
+  <!-- groups = مين يقدر يشوف المينيو -->
+
+  <menuitem
+    id="menu_dot_playstation_configuration"
+    name="Configuration"
+    parent="menu_dot_playstation_root"
+    sequence="100"
+    groups="dot_playstation_base.group_dot_playstation_manager"
+  />
+  <!-- parent = يخلي المينيو دي child تحت root menu -->
+
+  <menuitem
+    id="menu_dot_playstation_customers"
+    name="Customers"
+    parent="menu_dot_playstation_root"
+    action="contacts.action_contacts"
+    sequence="20"
+    groups="dot_playstation_base.group_dot_playstation_user,dot_playstation_base.group_dot_playstation_supervisor,dot_playstation_base.group_dot_playstation_manager"
+  />
+  <!-- action = الإجراء اللي يفتح لما المستخدم يضغط على المينيو -->
+  <!-- هنا بيروح يفتح شاشة العملاء القياسية -->
+</odoo>
